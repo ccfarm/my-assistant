@@ -1,0 +1,28 @@
+{
+  "name": "daily-weather-zh",
+  "version": "1.1.0",
+  "description": "Chinese-language daily weather forecast and broadcast for any city. Generates structured weather reports with life tips using public weather APIs.",
+  "requires": {
+    "env": [],
+    "credentials": []
+  },
+  "tags": [
+    "weather",
+    "forecast",
+    "tianqi",
+    "daily",
+    "chinese",
+    "zh",
+    "broadcast",
+    "automation",
+    "temperature",
+    "city",
+    "china",
+    "travel",
+    "life",
+    "loop",
+    "wttr",
+    "air-quality",
+    "latest"
+  ]
+}
